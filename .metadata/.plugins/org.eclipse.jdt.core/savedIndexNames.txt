@@ -1,0 +1,4 @@
+INDEX VERSION 1.134+E:\Faks\ris\Projekat\Projekat\.metadata\.plugins\org.eclipse.jdt.core
+1040219430.index
+1865797976.index
+1129027248.index

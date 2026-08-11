@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<qualifiedTypeNameHistroy>
+    <fullyQualifiedTypeName name="com.example.demo.repository.KategorijaRepository"/>
+    <fullyQualifiedTypeName name="com.example.demo.service.KategorijaService"/>
+    <fullyQualifiedTypeName name="com.example.demo.service.OcenaService"/>
+    <fullyQualifiedTypeName name="com.example.demo.service.RezervacijaService"/>
+    <fullyQualifiedTypeName name="com.example.demo.service.KomentarService"/>
+    <fullyQualifiedTypeName name="com.example.demo.repository.KomentarRepository"/>
+    <fullyQualifiedTypeName name="java.util.List"/>
+    <fullyQualifiedTypeName name="java.lang.Readable"/>
+    <fullyQualifiedTypeName name="model.Rezervacija"/>
+    <fullyQualifiedTypeName name="net.sf.jasperreports.engine.data.JRBeanCollectionDataSource"/>
+    <fullyQualifiedTypeName name="java.io.InputStream"/>
+    <fullyQualifiedTypeName name="net.sf.jasperreports.engine.util.JRLoader"/>
+    <fullyQualifiedTypeName name="net.sf.jasperreports.engine.JasperReport"/>
+    <fullyQualifiedTypeName name="net.sf.jasperreports.engine.JasperPrint"/>
+    <fullyQualifiedTypeName name="net.sf.jasperreports.engine.JasperFillManager"/>
+    <fullyQualifiedTypeName name="org.springframework.beans.factory.annotation.Autowired"/>
+    <fullyQualifiedTypeName name="com.example.demo.service.AranzmanService"/>
+    <fullyQualifiedTypeName name="com.example.demo.repository.AranzmanRepository"/>
+    <fullyQualifiedTypeName name="model.Korisnik"/>
+    <fullyQualifiedTypeName name="com.example.demo.converter.MyConverter"/>
+</qualifiedTypeNameHistroy>
