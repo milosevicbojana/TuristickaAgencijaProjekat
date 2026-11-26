@@ -21,7 +21,6 @@
 			<div class="alert alert-danger text-center">Nema slobodnih mesta za ovaj aranžman!</div>
 		</c:if>
 
-		<!-- Naslov i dugme odjavi se -->
 		<div class="d-flex justify-content-between align-items-center mb-4">
 			<h1 class="text-center mb-0">🏝️ Putnički aranžmani</h1>
 			<div>
@@ -30,19 +29,15 @@
 			</div>
 		</div>
 
-		<!-- Filter forma -->
 		<div class="mb-3">
 			<form action="${pageContext.request.contextPath}/filter" method="get" class="row g-2 align-items-end">
 
-				<!-- hidden input za tip stranice -->
 				<input type="hidden" name="tipStranice" value="user" />
 
-				<!-- Naziv aranžmana -->
 				<div class="col-lg">
 					<input type="text" name="naziv" class="form-control" placeholder="Naziv aranžmana" value="${filterNaziv != null ? filterNaziv : ''}">
 				</div>
 
-				<!-- Kategorija -->
 				<div class="col-lg">
 					<select name="kategorijaId" class="form-select">
 						<option value="">Sve kategorije</option>
@@ -54,27 +49,22 @@
 					</select>
 				</div>
 
-				<!-- Datum od -->
 				<div class="col-lg">
 					<input type="date" name="datumOd" class="form-control" value="${filterDatumOd != null ? filterDatumOd : ''}">
 				</div>
 
-				<!-- Datum do -->
 				<div class="col-lg">
 					<input type="date" name="datumDo" class="form-control" value="${filterDatumDo != null ? filterDatumDo : ''}">
 				</div>
 
-				<!-- Cena od -->
 				<div class="col-lg">
 					<input type="number" step="0.01" name="cenaOd" class="form-control" placeholder="Cena od" value="${filterCenaOd != null ? filterCenaOd : ''}">
 				</div>
 
-				<!-- Cena do -->
 				<div class="col-lg">
 					<input type="number" step="0.01" name="cenaDo" class="form-control" placeholder="Cena do" value="${filterCenaDo != null ? filterCenaDo : ''}">
 				</div>
 
-				<!-- Dugmad -->
 				<div class="col-lg d-flex gap-2">
 					<button type="submit" class="btn btn-success flex-grow-1">Filtriraj</button>
 					<a href="${pageContext.request.contextPath}/korisnici/user" class="btn btn-secondary flex-grow-1">Reset</a>
@@ -82,7 +72,6 @@
 			</form>
 		</div>
 
-		<!-- Lista aranžmana -->
 		<div class="row">
 			<c:if test="${empty aranzmani}">
 				<div class="col-12">

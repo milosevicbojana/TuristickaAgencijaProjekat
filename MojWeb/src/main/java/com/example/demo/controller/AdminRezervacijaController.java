@@ -63,14 +63,12 @@ public class AdminRezervacijaController {
 	@PostMapping("/rezervacije/otkazi/{id}")
 	public String otkaziRezervacijuAdmin(@PathVariable Long id) {
 		Rezervacija rezervacija = rezervacijaService.pronadjiPoId(id);
-		//if (rezervacija != null) {
-			Aranzman aranzman = rezervacija.getAranzman();
+		Aranzman aranzman = rezervacija.getAranzman();
 
-			aranzman.setSlobodnaMesta(aranzman.getSlobodnaMesta() + rezervacija.getBrojOsoba());
-			aranzmanService.sacuvaj(aranzman);
+		aranzman.setSlobodnaMesta(aranzman.getSlobodnaMesta() + rezervacija.getBrojOsoba());
+		aranzmanService.sacuvaj(aranzman);
 
-			rezervacijaService.obrisiRezervaciju(id);
-		//}
+		rezervacijaService.obrisiRezervaciju(id);
 
 		return "redirect:/admin/rezervacije";
 	}

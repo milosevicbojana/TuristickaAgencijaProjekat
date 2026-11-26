@@ -16,7 +16,6 @@ public class KorisnikDTO {
 	
 	@NotNull(message="Email ne sme biti null.")
 	@NotBlank(message="Email ne sme biti prazan.")
-	//@Pattern(regexp = "^[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\\.[A-Za-z]{2,}$", message = "Email mora imati tačku posle '@' i biti u ispravnom formatu (npr. korisnik@domen.com).")
 	@Email(message = "Email mora biti u ispravnom formatu (npr. korisnik@domen.com).")
 	private String email;
 	

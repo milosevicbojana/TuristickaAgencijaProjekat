@@ -20,7 +20,7 @@ public class KategorijaController {
     @GetMapping("/kategorije")
     public String prikaziSveKategorije(@RequestParam(value = "editId", required = false) Long editId, Model model) {
         model.addAttribute("kategorije", kategorijaService.getKategorije());
-        model.addAttribute("editId", editId); // ID kategorije koja se trenutno menja
+        model.addAttribute("editId", editId);
         return "admin/Kategorije";
     }
 

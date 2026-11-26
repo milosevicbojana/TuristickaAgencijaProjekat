@@ -13,7 +13,6 @@
 	<div class="container mt-5">
 		<h2 class="mb-4 text-center">📊 Statistika aranžmana</h2>
 
-		<!-- 🔹 Tabela 1: Broj rezervacija po aranžmanu (poslednjih 30 dana) -->
 		<h4 class="mt-4 mb-3">Broj rezervacija po aranžmanu (poslednjih 30 dana)</h4>
 		<table class="table table-bordered table-striped">
 			<thead class="table-dark">
@@ -37,7 +36,6 @@
 			</tbody>
 		</table>
 
-		<!-- 🔹 Tabela 2: Prihodi po aranžmanu -->
 		<h4 class="mt-5 mb-3">Prihodi po aranžmanu</h4>
 		<table class="table table-bordered table-striped">
 			<thead class="table-dark">
@@ -61,7 +59,6 @@
 			</tbody>
 		</table>
 
-		<!-- 🔹 Dugme za povratak -->
 		<div class="mt-4 text-center">
 			<a href="${pageContext.request.contextPath}/korisnici/admin" class="btn btn-secondary">Nazad na početnu</a>
 		</div>

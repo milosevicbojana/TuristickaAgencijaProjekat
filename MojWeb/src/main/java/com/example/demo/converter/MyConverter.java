@@ -14,7 +14,7 @@ public class MyConverter implements Converter<String, Date> {
     @Override
     public Date convert(String source) {
         if (source == null || source.trim().isEmpty()) {
-            return null; // ako nije popunjeno polje za datum
+            return null;
         }
         try {
             return dateFormat.parse(source);

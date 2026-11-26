@@ -12,7 +12,6 @@ import java.util.List;
  * 
  */
 @Entity
-//@Table(name="Aranzman")
 @NamedQuery(name="Aranzman.findAll", query="SELECT a FROM Aranzman a")
 public class Aranzman implements Serializable {
 	private static final long serialVersionUID = 1L;

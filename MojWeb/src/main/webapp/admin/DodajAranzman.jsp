@@ -22,7 +22,6 @@
 						<form:errors path="naziv" cssClass="text-danger" />
 					</div>
 
-					<!-- Opis -->
 					<div class="mb-3">
 						<label class="form-label">Opis</label>
 						<form:textarea path="opis" cssClass="form-control" rows="4" />

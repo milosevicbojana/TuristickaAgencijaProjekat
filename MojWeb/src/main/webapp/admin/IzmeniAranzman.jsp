@@ -58,7 +58,6 @@
                     </select>
                 </div>
 
-                <!-- Dugmad iste veličine -->
                 <div class="d-grid gap-2">
                     <button type="submit" class="btn btn-success">Sačuvaj izmene</button>
                     <a href="${pageContext.request.contextPath}/korisnici/admin" class="btn btn-secondary">Nazad na početnu</a>

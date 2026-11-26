@@ -48,22 +48,19 @@ public class RezervacijaController {
 
         Korisnik korisnik = (Korisnik) session.getAttribute("ulogovan");
         if (korisnik == null) {
-        	//moled.addAttribute("id", korisnik.getId());
-            return "redirect:/index"; //return "/korisnik/rezervisi/{id}"; ili "redirect:/korisnici/user?error=noSeats";
+            return "redirect:/index";
         }
 
         Aranzman aranzman = aranzmanService.pronadjiPoId(id);
         if (aranzman == null || brojMesta <= 0 || aranzman.getSlobodnaMesta() < brojMesta) {
-            return "redirect:/korisnici/user";//?error=noSeats"; //vidi sta je user
+            return "redirect:/korisnici/user";
         }
-        
-        //aranzmanService.sacuvaj(aranzman);
 
         rezervacijaService.napraviRezervaciju(korisnik, aranzman, brojMesta);
 
-        return "redirect:/korisnici/user";//?success=ok";
+        return "redirect:/korisnici/user";
     }
-    
+
     @PostMapping("/otkaziRezervaciju/{id}")
     public String otkaziRezervaciju(@PathVariable Long id, HttpSession session) {
 
@@ -71,7 +68,7 @@ public class RezervacijaController {
 
         Rezervacija rezervacija = rezervacijaService.pronadjiPoId(id);
         if (rezervacija == null || rezervacija.getKorisnik().getId() != korisnik.getId()) {
-            return "redirect:/korisnikRez/rezervacije";//?error=noAccess";
+            return "redirect:/korisnikRez/rezervacije";
         }
 
         Aranzman aranzman = rezervacija.getAranzman();
@@ -80,7 +77,7 @@ public class RezervacijaController {
 
         rezervacijaService.obrisiRezervaciju(id);
 
-        return "redirect:/korisnikRez/rezervacije";//?success=otkazano";
+        return "redirect:/korisnikRez/rezervacije";
     }
     
     @GetMapping("/izvestaj/rezervacija/{id}")

@@ -56,10 +56,6 @@ public class RezervacijaService {
         return rezervacijaRepository.findByKorisnikId(korisnikId);
     }
 
-//    public Rezervacija sacuvaj(Rezervacija rezervacija) {
-//        return rezervacijaRepository.save(rezervacija);
-//    }
-    
     public void obrisiRezervaciju(Long id) {
         rezervacijaRepository.deleteById(id);
     }

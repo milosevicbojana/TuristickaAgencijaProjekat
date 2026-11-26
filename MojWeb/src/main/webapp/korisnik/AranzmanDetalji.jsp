@@ -17,13 +17,10 @@
 			<div class="alert alert-success text-center">Komentar i ocena su uspešno dodati!</div>
 		</c:if>
 
-		<!-- Naslov -->
 		<h1 class="text-center mb-4">Detalji aranžmana</h1>
 
-		<!-- Kartica sa detaljima, komentarima i ocenama -->
 		<div class="card shadow-sm mb-4">
 			<div class="card-body">
-				<!-- Osnovni podaci aranžmana -->
 				<h3 class="card-title">${aranzman.naziv}</h3>
 				<p class="card-text mb-2">
 					<strong>Opis:</strong> ${aranzman.opis}<br> <strong>Datum:</strong>
@@ -33,9 +30,7 @@
 					${aranzman.kategorija.naziv}
 				</p>
 
-				<!-- Komentari -->
 				<h5 class="mt-4">Komentari korisnika</h5>
-				<!-- mt-4 daje veći razmak od prethodnog sadržaja -->
 				<c:if test="${empty aranzman.komentars}">
 					<div class="alert alert-warning">Nema komentara za ovaj aranžman.</div>
 				</c:if>
@@ -48,9 +43,7 @@
 					</div>
 				</c:forEach>
 
-				<!-- Ocene -->
 				<h5 class="mt-4">Ocene korisnika</h5>
-				<!-- mt-4 daje veći razmak -->
 				<c:if test="${empty aranzman.ocenas}">
 					<div class="alert alert-warning">Nema ocena za ovaj aranžman.</div>
 				</c:if>
@@ -62,7 +55,6 @@
 					</div>
 				</c:forEach>
 
-				<!-- Forma za dodavanje komentara i ocene -->
 				<h5 class="mt-4">Dodaj komentar i ocenu</h5>
 				<form
 					action="${pageContext.request.contextPath}/korisnik/dodajKomentarOcenu/${aranzman.id}"
@@ -87,11 +79,8 @@
 				</form>
 
 			</div>
-			<!-- kraj card-body -->
 		</div>
-		<!-- kraj kartice -->
 
-		<!-- Dugmad ispod cele kartice -->
 		<div class="d-flex justify-content-between mb-4">
 			<a href="${pageContext.request.contextPath}/korisnici/user"
 				class="btn btn-secondary">Nazad</a>
@@ -101,7 +90,7 @@
 				method="post" class="d-flex align-items-center">
 
 				<div class="me-2">
-					<label for="brojMesta" class="form-label">Broj mesta:</label> 
+					<label for="brojMesta" class="form-label">Broj mesta:</label>
 					<input type="number" id="brojMesta" name="brojMesta" class="form-control" min="1" max="${aranzman.slobodnaMesta}" value="1" required>
 				</div>
 

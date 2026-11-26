@@ -81,9 +81,6 @@ public class AranzmanController {
 	@GetMapping("/aranzman/{id}")
 	public String prikaziDetaljeAranzmana(@PathVariable Long id, Model model) {
 		Aranzman aranzman = aranzmanService.pronadjiPoId(id);
-//		if (aranzman == null) {
-//			return "redirect:/korisnici/user";
-//		}
 		model.addAttribute("aranzman", aranzman);
 		return "korisnik/AranzmanDetalji";
 	}
@@ -120,21 +117,19 @@ public class AranzmanController {
 			@RequestParam Long kategorijaId) {
 		Aranzman aranzman = aranzmanService.pronadjiPoId(id);
 		
-		//if (aranzman != null) {
-			aranzman.setNaziv(naziv);
-			aranzman.setOpis(opis);
-			aranzman.setCena(cena);
-			aranzman.setSlobodnaMesta(slobodnaMesta);
-			aranzman.setDatumPocetka(myConverter.convert(datumPocetka));
-			aranzman.setDatumZavrsetka(myConverter.convert(datumZavrsetka));
+		aranzman.setNaziv(naziv);
+		aranzman.setOpis(opis);
+		aranzman.setCena(cena);
+		aranzman.setSlobodnaMesta(slobodnaMesta);
+		aranzman.setDatumPocetka(myConverter.convert(datumPocetka));
+		aranzman.setDatumZavrsetka(myConverter.convert(datumZavrsetka));
 
-			if (kategorijaId != null && kategorijaId != 0) {
-				Kategorija kat = kategorijaService.pronadjiPoId(kategorijaId);
-				aranzman.setKategorija(kat);
-			}
+		if (kategorijaId != null && kategorijaId != 0) {
+			Kategorija kat = kategorijaService.pronadjiPoId(kategorijaId);
+			aranzman.setKategorija(kat);
+		}
 
-			aranzmanService.sacuvaj(aranzman);
-		//}
+		aranzmanService.sacuvaj(aranzman);
 
 		return "redirect:/korisnici/admin";
 	}

@@ -46,7 +46,6 @@
 						<th>Aranžman</th>
 						<th>Broj osoba</th>
 						<th>Ukupna cena (RSD)</th>
-						<!-- NOVA KOLONA -->
 						<th>Datum rezervacije</th>
 						<th>Status</th>
 						<th style="width: 140px;">Akcije</th>
@@ -59,7 +58,6 @@
 							<td>${r.aranzman.naziv}</td>
 							<td>${r.brojOsoba}</td>
 
-							<!-- NOVA KOLONA: Ukupna cena formatirana na dve decimale -->
 							<td><fmt:formatNumber value="${r.ukupnaCena}" type="number" minFractionDigits="2" groupingUsed="false" /></td>
 
 							<td><fmt:formatDate value="${r.datumRezervacije}" pattern="dd.MM.yyyy HH:mm" /></td>

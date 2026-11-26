@@ -25,17 +25,14 @@
 			<form action="${pageContext.request.contextPath}/filter" method="get"
 				class="row g-2 align-items-end">
 
-				<!-- hidden input za tip stranice -->
 				<input type="hidden" name="tipStranice" value="admin" />
 
-				<!-- Naziv aranžmana -->
 				<div class="col-lg">
 					<input type="text" name="naziv" class="form-control"
 						placeholder="Naziv aranžmana"
 						value="${filterNaziv != null ? filterNaziv : ''}">
 				</div>
 
-				<!-- Kategorija -->
 				<div class="col-lg">
 					<select name="kategorijaId" class="form-select">
 						<option value="">Sve kategorije</option>
@@ -47,33 +44,28 @@
 					</select>
 				</div>
 
-				<!-- Datum od -->
 				<div class="col-lg">
 					<input type="date" name="datumOd" class="form-control"
 						value="${filterDatumOd != null ? filterDatumOd : ''}">
 				</div>
 
-				<!-- Datum do -->
 				<div class="col-lg">
 					<input type="date" name="datumDo" class="form-control"
 						value="${filterDatumDo != null ? filterDatumDo : ''}">
 				</div>
 
-				<!-- Cena od -->
 				<div class="col-lg">
 					<input type="number" step="0.01" name="cenaOd" class="form-control"
 						placeholder="Cena od"
 						value="${filterCenaOd != null ? filterCenaOd : ''}">
 				</div>
 
-				<!-- Cena do -->
 				<div class="col-lg">
 					<input type="number" step="0.01" name="cenaDo" class="form-control"
 						placeholder="Cena do"
 						value="${filterCenaDo != null ? filterCenaDo : ''}">
 				</div>
 
-				<!-- Dugmad -->
 				<div class="col-lg d-flex gap-2">
 					<button type="submit" class="btn btn-success flex-grow-1">Filtriraj</button>
 					<a href="${pageContext.request.contextPath}/korisnici/admin"
@@ -89,7 +81,6 @@
 						<th>Opis</th>
 						<th>Cena</th>
 						<th>Kategorija</th>
-						<!-- nova kolona -->
 						<th>Akcije</th>
 					</tr>
 				</thead>
@@ -100,7 +91,6 @@
 							<td>${a.opis}</td>
 							<td>${a.cena}RSD</td>
 							<td>${a.kategorija != null ? a.kategorija.naziv : ''}</td>
-							<!-- nova kolona -->
 							<td><a
 								href="${pageContext.request.contextPath}/admin/izmeniAranzman/${a.id}"
 								class="btn btn-warning btn-sm">Izmeni</a> <a
